@@ -1,3 +1,5 @@
 file6 line 3
 1=2
+a=b
+c=d
 2=3
